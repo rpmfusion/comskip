@@ -12,7 +12,7 @@
 
 Name:           comskip
 Version:        0.83
-Release:        6%{?relver}%{?dist}
+Release:        7%{?relver}%{?dist}
 Summary:        A free commercial detector
 License:        GPL-2.0-or-later
 URL:            https://github.com/erikkaashoek/Comskip
@@ -43,6 +43,9 @@ export CFLAGS="$CFLAGS -std=gnu17"
 %{_bindir}/comskip
 
 %changelog
+* Sat Aug 22 2026 Leigh Scott <leigh123linux@gmail.com> - 0.83-7
+- Rebuild for new ffmpeg
+
 * Sun Aug 02 2026 RPM Fusion Release Engineering <leigh123linux@rpmfusion.org> - 0.83-6
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_45_Mass_Rebuild
 
